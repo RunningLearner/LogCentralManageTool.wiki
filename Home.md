@@ -1,1 +1,9 @@
-Welcome to the LogCentralManageTool wiki!
+# 프로젝트 목표
+- WPF 경험
+- Kafka 경험
+- 향후 많아질 앱들의 모니터링을 한 곳에서 할 수 있어야합니다.
+
+# 요구 사항
+- Azure AppInsights 처럼 시간에 따른 로그 빈도 그래프를 확인할 수 있습니다.
+- Log 레벨에 따라 필터링하여 볼 수 있습니다.
+- 개별 로그 클릭 시 세부 내용을 볼 수 있습니다.
